@@ -1,0 +1,320 @@
+2026-01-07 12:41:31 Array
+(
+    [incoming] => 
+)
+
+2026-01-07 12:41:31 Array
+(
+    [error] => phone is required
+)
+
+2026-01-07 12:42:30 Array
+(
+    [incoming] => Array
+        (
+            [phone] => 01681149497
+        )
+
+)
+
+2026-01-07 12:42:31 Array
+(
+    [incoming] => Array
+        (
+            [phone] => 01681149497
+        )
+
+)
+
+2026-01-07 12:42:32 Array
+(
+    [incoming] => Array
+        (
+            [phone] => 01681149497
+        )
+
+)
+
+2026-01-07 12:42:32 Array
+(
+    [incoming] => Array
+        (
+            [phone] => 01681149497
+        )
+
+)
+
+2026-01-07 12:42:32 Array
+(
+    [incoming] => Array
+        (
+            [phone] => 01681149497
+        )
+
+)
+
+2026-01-07 12:42:32 Array
+(
+    [incoming] => Array
+        (
+            [phone] => 01681149497
+        )
+
+)
+
+2026-01-07 12:42:32 Array
+(
+    [incoming] => Array
+        (
+            [phone] => 01681149497
+        )
+
+)
+
+2026-01-07 12:42:32 Array
+(
+    [incoming] => Array
+        (
+            [phone] => 01681149497
+        )
+
+)
+
+2026-01-07 12:42:33 Array
+(
+    [incoming] => Array
+        (
+            [phone] => 01681149497
+        )
+
+)
+
+2026-01-07 12:42:34 Array
+(
+    [response] => {"status":"success","data":{"pathao":{"name":"Pathao","logo":"https:\/\/api.bdcourier.com\/c-logo\/pathao-logo.png","total_parcel":7,"success_parcel":7,"cancelled_parcel":0,"success_ratio":100},"steadfast":{"name":"SteadFast","logo":"https:\/\/api.bdcourier.com\/c-logo\/steadfast-logo.png","total_parcel":3,"success_parcel":"3","cancelled_parcel":"0","success_ratio":100},"parceldex":{"name":"ParcelDex","logo":"https:\/\/api.bdcourier.com\/c-logo\/parceldex-logo.png","total_parcel":0,"success_parcel":0,"cancelled_parcel":0,"success_ratio":0},"redx":{"name":"Redx","logo":"https:\/\/api.bdcourier.com\/c-logo\/redx-logo.png","total_parcel":8,"success_parcel":7,"cancelled_parcel":1,"success_ratio":87.5},"paperfly":{"name":"PaperFly","logo":"https:\/\/api.bdcourier.com\/c-logo\/paperfly-logo.png","total_parcel":0,"success_parcel":0,"cancelled_parcel":0,"success_ratio":0},"carrybee":{"name":"CarryBee","logo":"https:\/\/api.bdcourier.com\/c-logo\/carrybee-logo.webp","total_parcel":0,"success_parcel":0,"cancelled_parcel":0,"success_ratio":0},"summary":{"total_parcel":18,"success_parcel":17,"cancelled_parcel":1,"success_ratio":94.43999999999999772626324556767940521240234375}},"reports":[]}
+    [status] => 200
+)
+
+2026-01-07 12:42:34 Array
+(
+    [incoming] => Array
+        (
+            [phone] => 01681149497
+        )
+
+)
+
+2026-01-07 12:42:34 Array
+(
+    [response] => {"status":"success","data":{"pathao":{"name":"Pathao","logo":"https:\/\/api.bdcourier.com\/c-logo\/pathao-logo.png","total_parcel":7,"success_parcel":7,"cancelled_parcel":0,"success_ratio":100},"steadfast":{"name":"SteadFast","logo":"https:\/\/api.bdcourier.com\/c-logo\/steadfast-logo.png","total_parcel":3,"success_parcel":"3","cancelled_parcel":"0","success_ratio":100},"parceldex":{"name":"ParcelDex","logo":"https:\/\/api.bdcourier.com\/c-logo\/parceldex-logo.png","total_parcel":0,"success_parcel":0,"cancelled_parcel":0,"success_ratio":0},"redx":{"name":"Redx","logo":"https:\/\/api.bdcourier.com\/c-logo\/redx-logo.png","total_parcel":8,"success_parcel":7,"cancelled_parcel":1,"success_ratio":87.5},"paperfly":{"name":"PaperFly","logo":"https:\/\/api.bdcourier.com\/c-logo\/paperfly-logo.png","total_parcel":0,"success_parcel":0,"cancelled_parcel":0,"success_ratio":0},"carrybee":{"name":"CarryBee","logo":"https:\/\/api.bdcourier.com\/c-logo\/carrybee-logo.webp","total_parcel":0,"success_parcel":0,"cancelled_parcel":0,"success_ratio":0},"summary":{"total_parcel":18,"success_parcel":17,"cancelled_parcel":1,"success_ratio":94.43999999999999772626324556767940521240234375}},"reports":[]}
+    [status] => 200
+)
+
+2026-01-07 12:42:34 Array
+(
+    [incoming] => Array
+        (
+            [phone] => 01681149497
+        )
+
+)
+
+2026-01-07 12:42:35 Array
+(
+    [response] => {"status":"success","data":{"pathao":{"name":"Pathao","logo":"https:\/\/api.bdcourier.com\/c-logo\/pathao-logo.png","total_parcel":7,"success_parcel":7,"cancelled_parcel":0,"success_ratio":100},"steadfast":{"name":"SteadFast","logo":"https:\/\/api.bdcourier.com\/c-logo\/steadfast-logo.png","total_parcel":3,"success_parcel":"3","cancelled_parcel":"0","success_ratio":100},"parceldex":{"name":"ParcelDex","logo":"https:\/\/api.bdcourier.com\/c-logo\/parceldex-logo.png","total_parcel":0,"success_parcel":0,"cancelled_parcel":0,"success_ratio":0},"redx":{"name":"Redx","logo":"https:\/\/api.bdcourier.com\/c-logo\/redx-logo.png","total_parcel":8,"success_parcel":7,"cancelled_parcel":1,"success_ratio":87.5},"paperfly":{"name":"PaperFly","logo":"https:\/\/api.bdcourier.com\/c-logo\/paperfly-logo.png","total_parcel":0,"success_parcel":0,"cancelled_parcel":0,"success_ratio":0},"carrybee":{"name":"CarryBee","logo":"https:\/\/api.bdcourier.com\/c-logo\/carrybee-logo.webp","total_parcel":0,"success_parcel":0,"cancelled_parcel":0,"success_ratio":0},"summary":{"total_parcel":18,"success_parcel":17,"cancelled_parcel":1,"success_ratio":94.43999999999999772626324556767940521240234375}},"reports":[]}
+    [status] => 200
+)
+
+2026-01-07 12:42:35 Array
+(
+    [incoming] => Array
+        (
+            [phone] => 01681149497
+        )
+
+)
+
+2026-01-07 12:42:35 Array
+(
+    [response] => {"status":"success","data":{"pathao":{"name":"Pathao","logo":"https:\/\/api.bdcourier.com\/c-logo\/pathao-logo.png","total_parcel":7,"success_parcel":7,"cancelled_parcel":0,"success_ratio":100},"steadfast":{"name":"SteadFast","logo":"https:\/\/api.bdcourier.com\/c-logo\/steadfast-logo.png","total_parcel":3,"success_parcel":"3","cancelled_parcel":"0","success_ratio":100},"parceldex":{"name":"ParcelDex","logo":"https:\/\/api.bdcourier.com\/c-logo\/parceldex-logo.png","total_parcel":0,"success_parcel":0,"cancelled_parcel":0,"success_ratio":0},"redx":{"name":"Redx","logo":"https:\/\/api.bdcourier.com\/c-logo\/redx-logo.png","total_parcel":8,"success_parcel":7,"cancelled_parcel":1,"success_ratio":87.5},"paperfly":{"name":"PaperFly","logo":"https:\/\/api.bdcourier.com\/c-logo\/paperfly-logo.png","total_parcel":0,"success_parcel":0,"cancelled_parcel":0,"success_ratio":0},"carrybee":{"name":"CarryBee","logo":"https:\/\/api.bdcourier.com\/c-logo\/carrybee-logo.webp","total_parcel":0,"success_parcel":0,"cancelled_parcel":0,"success_ratio":0},"summary":{"total_parcel":18,"success_parcel":17,"cancelled_parcel":1,"success_ratio":94.43999999999999772626324556767940521240234375}},"reports":[]}
+    [status] => 200
+)
+
+2026-01-07 12:42:35 Array
+(
+    [incoming] => Array
+        (
+            [phone] => 01681149497
+        )
+
+)
+
+2026-01-07 12:42:35 Array
+(
+    [response] => {"status":"success","data":{"pathao":{"name":"Pathao","logo":"https:\/\/api.bdcourier.com\/c-logo\/pathao-logo.png","total_parcel":7,"success_parcel":7,"cancelled_parcel":0,"success_ratio":100},"steadfast":{"name":"SteadFast","logo":"https:\/\/api.bdcourier.com\/c-logo\/steadfast-logo.png","total_parcel":3,"success_parcel":"3","cancelled_parcel":"0","success_ratio":100},"parceldex":{"name":"ParcelDex","logo":"https:\/\/api.bdcourier.com\/c-logo\/parceldex-logo.png","total_parcel":0,"success_parcel":0,"cancelled_parcel":0,"success_ratio":0},"redx":{"name":"Redx","logo":"https:\/\/api.bdcourier.com\/c-logo\/redx-logo.png","total_parcel":8,"success_parcel":7,"cancelled_parcel":1,"success_ratio":87.5},"paperfly":{"name":"PaperFly","logo":"https:\/\/api.bdcourier.com\/c-logo\/paperfly-logo.png","total_parcel":0,"success_parcel":0,"cancelled_parcel":0,"success_ratio":0},"carrybee":{"name":"CarryBee","logo":"https:\/\/api.bdcourier.com\/c-logo\/carrybee-logo.webp","total_parcel":0,"success_parcel":0,"cancelled_parcel":0,"success_ratio":0},"summary":{"total_parcel":18,"success_parcel":17,"cancelled_parcel":1,"success_ratio":94.43999999999999772626324556767940521240234375}},"reports":[]}
+    [status] => 200
+)
+
+2026-01-07 12:42:35 Array
+(
+    [incoming] => Array
+        (
+            [phone] => 01681149497
+        )
+
+)
+
+2026-01-07 12:42:35 Array
+(
+    [response] => {"status":"success","data":{"pathao":{"name":"Pathao","logo":"https:\/\/api.bdcourier.com\/c-logo\/pathao-logo.png","total_parcel":7,"success_parcel":7,"cancelled_parcel":0,"success_ratio":100},"steadfast":{"name":"SteadFast","logo":"https:\/\/api.bdcourier.com\/c-logo\/steadfast-logo.png","total_parcel":3,"success_parcel":"3","cancelled_parcel":"0","success_ratio":100},"parceldex":{"name":"ParcelDex","logo":"https:\/\/api.bdcourier.com\/c-logo\/parceldex-logo.png","total_parcel":0,"success_parcel":0,"cancelled_parcel":0,"success_ratio":0},"redx":{"name":"Redx","logo":"https:\/\/api.bdcourier.com\/c-logo\/redx-logo.png","total_parcel":8,"success_parcel":7,"cancelled_parcel":1,"success_ratio":87.5},"paperfly":{"name":"PaperFly","logo":"https:\/\/api.bdcourier.com\/c-logo\/paperfly-logo.png","total_parcel":0,"success_parcel":0,"cancelled_parcel":0,"success_ratio":0},"carrybee":{"name":"CarryBee","logo":"https:\/\/api.bdcourier.com\/c-logo\/carrybee-logo.webp","total_parcel":0,"success_parcel":0,"cancelled_parcel":0,"success_ratio":0},"summary":{"total_parcel":18,"success_parcel":17,"cancelled_parcel":1,"success_ratio":94.43999999999999772626324556767940521240234375}},"reports":[]}
+    [status] => 200
+)
+
+2026-01-07 12:42:35 Array
+(
+    [incoming] => Array
+        (
+            [phone] => 01681149497
+        )
+
+)
+
+2026-01-07 12:42:35 Array
+(
+    [response] => {"status":"success","data":{"pathao":{"name":"Pathao","logo":"https:\/\/api.bdcourier.com\/c-logo\/pathao-logo.png","total_parcel":7,"success_parcel":7,"cancelled_parcel":0,"success_ratio":100},"steadfast":{"name":"SteadFast","logo":"https:\/\/api.bdcourier.com\/c-logo\/steadfast-logo.png","total_parcel":3,"success_parcel":"3","cancelled_parcel":"0","success_ratio":100},"parceldex":{"name":"ParcelDex","logo":"https:\/\/api.bdcourier.com\/c-logo\/parceldex-logo.png","total_parcel":0,"success_parcel":0,"cancelled_parcel":0,"success_ratio":0},"redx":{"name":"Redx","logo":"https:\/\/api.bdcourier.com\/c-logo\/redx-logo.png","total_parcel":8,"success_parcel":7,"cancelled_parcel":1,"success_ratio":87.5},"paperfly":{"name":"PaperFly","logo":"https:\/\/api.bdcourier.com\/c-logo\/paperfly-logo.png","total_parcel":0,"success_parcel":0,"cancelled_parcel":0,"success_ratio":0},"carrybee":{"name":"CarryBee","logo":"https:\/\/api.bdcourier.com\/c-logo\/carrybee-logo.webp","total_parcel":0,"success_parcel":0,"cancelled_parcel":0,"success_ratio":0},"summary":{"total_parcel":18,"success_parcel":17,"cancelled_parcel":1,"success_ratio":94.43999999999999772626324556767940521240234375}},"reports":[]}
+    [status] => 200
+)
+
+2026-01-07 12:42:36 Array
+(
+    [response] => {"status":"success","data":{"pathao":{"name":"Pathao","logo":"https:\/\/api.bdcourier.com\/c-logo\/pathao-logo.png","total_parcel":7,"success_parcel":7,"cancelled_parcel":0,"success_ratio":100},"steadfast":{"name":"SteadFast","logo":"https:\/\/api.bdcourier.com\/c-logo\/steadfast-logo.png","total_parcel":3,"success_parcel":"3","cancelled_parcel":"0","success_ratio":100},"parceldex":{"name":"ParcelDex","logo":"https:\/\/api.bdcourier.com\/c-logo\/parceldex-logo.png","total_parcel":0,"success_parcel":0,"cancelled_parcel":0,"success_ratio":0},"redx":{"name":"Redx","logo":"https:\/\/api.bdcourier.com\/c-logo\/redx-logo.png","total_parcel":8,"success_parcel":7,"cancelled_parcel":1,"success_ratio":87.5},"paperfly":{"name":"PaperFly","logo":"https:\/\/api.bdcourier.com\/c-logo\/paperfly-logo.png","total_parcel":0,"success_parcel":0,"cancelled_parcel":0,"success_ratio":0},"carrybee":{"name":"CarryBee","logo":"https:\/\/api.bdcourier.com\/c-logo\/carrybee-logo.webp","total_parcel":0,"success_parcel":0,"cancelled_parcel":0,"success_ratio":0},"summary":{"total_parcel":18,"success_parcel":17,"cancelled_parcel":1,"success_ratio":94.43999999999999772626324556767940521240234375}},"reports":[]}
+    [status] => 200
+)
+
+2026-01-07 12:42:37 Array
+(
+    [response] => {"status":"success","data":{"pathao":{"name":"Pathao","logo":"https:\/\/api.bdcourier.com\/c-logo\/pathao-logo.png","total_parcel":7,"success_parcel":7,"cancelled_parcel":0,"success_ratio":100},"steadfast":{"name":"SteadFast","logo":"https:\/\/api.bdcourier.com\/c-logo\/steadfast-logo.png","total_parcel":3,"success_parcel":"3","cancelled_parcel":"0","success_ratio":100},"parceldex":{"name":"ParcelDex","logo":"https:\/\/api.bdcourier.com\/c-logo\/parceldex-logo.png","total_parcel":0,"success_parcel":0,"cancelled_parcel":0,"success_ratio":0},"redx":{"name":"Redx","logo":"https:\/\/api.bdcourier.com\/c-logo\/redx-logo.png","total_parcel":8,"success_parcel":7,"cancelled_parcel":1,"success_ratio":87.5},"paperfly":{"name":"PaperFly","logo":"https:\/\/api.bdcourier.com\/c-logo\/paperfly-logo.png","total_parcel":0,"success_parcel":0,"cancelled_parcel":0,"success_ratio":0},"carrybee":{"name":"CarryBee","logo":"https:\/\/api.bdcourier.com\/c-logo\/carrybee-logo.webp","total_parcel":0,"success_parcel":0,"cancelled_parcel":0,"success_ratio":0},"summary":{"total_parcel":18,"success_parcel":17,"cancelled_parcel":1,"success_ratio":94.43999999999999772626324556767940521240234375}},"reports":[]}
+    [status] => 200
+)
+
+2026-01-07 12:42:37 Array
+(
+    [response] => {"status":"success","data":{"pathao":{"name":"Pathao","logo":"https:\/\/api.bdcourier.com\/c-logo\/pathao-logo.png","total_parcel":7,"success_parcel":7,"cancelled_parcel":0,"success_ratio":100},"steadfast":{"name":"SteadFast","logo":"https:\/\/api.bdcourier.com\/c-logo\/steadfast-logo.png","total_parcel":3,"success_parcel":"3","cancelled_parcel":"0","success_ratio":100},"parceldex":{"name":"ParcelDex","logo":"https:\/\/api.bdcourier.com\/c-logo\/parceldex-logo.png","total_parcel":0,"success_parcel":0,"cancelled_parcel":0,"success_ratio":0},"redx":{"name":"Redx","logo":"https:\/\/api.bdcourier.com\/c-logo\/redx-logo.png","total_parcel":8,"success_parcel":7,"cancelled_parcel":1,"success_ratio":87.5},"paperfly":{"name":"PaperFly","logo":"https:\/\/api.bdcourier.com\/c-logo\/paperfly-logo.png","total_parcel":0,"success_parcel":0,"cancelled_parcel":0,"success_ratio":0},"carrybee":{"name":"CarryBee","logo":"https:\/\/api.bdcourier.com\/c-logo\/carrybee-logo.webp","total_parcel":0,"success_parcel":0,"cancelled_parcel":0,"success_ratio":0},"summary":{"total_parcel":18,"success_parcel":17,"cancelled_parcel":1,"success_ratio":94.43999999999999772626324556767940521240234375}},"reports":[]}
+    [status] => 200
+)
+
+2026-01-07 12:42:38 Array
+(
+    [response] => {"status":"success","data":{"pathao":{"name":"Pathao","logo":"https:\/\/api.bdcourier.com\/c-logo\/pathao-logo.png","total_parcel":7,"success_parcel":7,"cancelled_parcel":0,"success_ratio":100},"steadfast":{"name":"SteadFast","logo":"https:\/\/api.bdcourier.com\/c-logo\/steadfast-logo.png","total_parcel":3,"success_parcel":"3","cancelled_parcel":"0","success_ratio":100},"parceldex":{"name":"ParcelDex","logo":"https:\/\/api.bdcourier.com\/c-logo\/parceldex-logo.png","total_parcel":0,"success_parcel":0,"cancelled_parcel":0,"success_ratio":0},"redx":{"name":"Redx","logo":"https:\/\/api.bdcourier.com\/c-logo\/redx-logo.png","total_parcel":8,"success_parcel":7,"cancelled_parcel":1,"success_ratio":87.5},"paperfly":{"name":"PaperFly","logo":"https:\/\/api.bdcourier.com\/c-logo\/paperfly-logo.png","total_parcel":0,"success_parcel":0,"cancelled_parcel":0,"success_ratio":0},"carrybee":{"name":"CarryBee","logo":"https:\/\/api.bdcourier.com\/c-logo\/carrybee-logo.webp","total_parcel":0,"success_parcel":0,"cancelled_parcel":0,"success_ratio":0},"summary":{"total_parcel":18,"success_parcel":17,"cancelled_parcel":1,"success_ratio":94.43999999999999772626324556767940521240234375}},"reports":[]}
+    [status] => 200
+)
+
+2026-01-07 12:42:38 Array
+(
+    [response] => {"status":"success","data":{"pathao":{"name":"Pathao","logo":"https:\/\/api.bdcourier.com\/c-logo\/pathao-logo.png","total_parcel":7,"success_parcel":7,"cancelled_parcel":0,"success_ratio":100},"steadfast":{"name":"SteadFast","logo":"https:\/\/api.bdcourier.com\/c-logo\/steadfast-logo.png","total_parcel":3,"success_parcel":"3","cancelled_parcel":"0","success_ratio":100},"parceldex":{"name":"ParcelDex","logo":"https:\/\/api.bdcourier.com\/c-logo\/parceldex-logo.png","total_parcel":0,"success_parcel":0,"cancelled_parcel":0,"success_ratio":0},"redx":{"name":"Redx","logo":"https:\/\/api.bdcourier.com\/c-logo\/redx-logo.png","total_parcel":8,"success_parcel":7,"cancelled_parcel":1,"success_ratio":87.5},"paperfly":{"name":"PaperFly","logo":"https:\/\/api.bdcourier.com\/c-logo\/paperfly-logo.png","total_parcel":0,"success_parcel":0,"cancelled_parcel":0,"success_ratio":0},"carrybee":{"name":"CarryBee","logo":"https:\/\/api.bdcourier.com\/c-logo\/carrybee-logo.webp","total_parcel":0,"success_parcel":0,"cancelled_parcel":0,"success_ratio":0},"summary":{"total_parcel":18,"success_parcel":17,"cancelled_parcel":1,"success_ratio":94.43999999999999772626324556767940521240234375}},"reports":[]}
+    [status] => 200
+)
+
+2026-01-07 12:42:39 Array
+(
+    [response] => {"status":"success","data":{"pathao":{"name":"Pathao","logo":"https:\/\/api.bdcourier.com\/c-logo\/pathao-logo.png","total_parcel":7,"success_parcel":7,"cancelled_parcel":0,"success_ratio":100},"steadfast":{"name":"SteadFast","logo":"https:\/\/api.bdcourier.com\/c-logo\/steadfast-logo.png","total_parcel":3,"success_parcel":"3","cancelled_parcel":"0","success_ratio":100},"parceldex":{"name":"ParcelDex","logo":"https:\/\/api.bdcourier.com\/c-logo\/parceldex-logo.png","total_parcel":0,"success_parcel":0,"cancelled_parcel":0,"success_ratio":0},"redx":{"name":"Redx","logo":"https:\/\/api.bdcourier.com\/c-logo\/redx-logo.png","total_parcel":8,"success_parcel":7,"cancelled_parcel":1,"success_ratio":87.5},"paperfly":{"name":"PaperFly","logo":"https:\/\/api.bdcourier.com\/c-logo\/paperfly-logo.png","total_parcel":0,"success_parcel":0,"cancelled_parcel":0,"success_ratio":0},"carrybee":{"name":"CarryBee","logo":"https:\/\/api.bdcourier.com\/c-logo\/carrybee-logo.webp","total_parcel":0,"success_parcel":0,"cancelled_parcel":0,"success_ratio":0},"summary":{"total_parcel":18,"success_parcel":17,"cancelled_parcel":1,"success_ratio":94.43999999999999772626324556767940521240234375}},"reports":[]}
+    [status] => 200
+)
+
+2026-01-07 12:42:40 Array
+(
+    [response] => {"status":"success","data":{"pathao":{"name":"Pathao","logo":"https:\/\/api.bdcourier.com\/c-logo\/pathao-logo.png","total_parcel":7,"success_parcel":7,"cancelled_parcel":0,"success_ratio":100},"steadfast":{"name":"SteadFast","logo":"https:\/\/api.bdcourier.com\/c-logo\/steadfast-logo.png","total_parcel":3,"success_parcel":"3","cancelled_parcel":"0","success_ratio":100},"parceldex":{"name":"ParcelDex","logo":"https:\/\/api.bdcourier.com\/c-logo\/parceldex-logo.png","total_parcel":0,"success_parcel":0,"cancelled_parcel":0,"success_ratio":0},"redx":{"name":"Redx","logo":"https:\/\/api.bdcourier.com\/c-logo\/redx-logo.png","total_parcel":8,"success_parcel":7,"cancelled_parcel":1,"success_ratio":87.5},"paperfly":{"name":"PaperFly","logo":"https:\/\/api.bdcourier.com\/c-logo\/paperfly-logo.png","total_parcel":0,"success_parcel":0,"cancelled_parcel":0,"success_ratio":0},"carrybee":{"name":"CarryBee","logo":"https:\/\/api.bdcourier.com\/c-logo\/carrybee-logo.webp","total_parcel":0,"success_parcel":0,"cancelled_parcel":0,"success_ratio":0},"summary":{"total_parcel":18,"success_parcel":17,"cancelled_parcel":1,"success_ratio":94.43999999999999772626324556767940521240234375}},"reports":[]}
+    [status] => 200
+)
+
+2026-01-07 12:42:40 Array
+(
+    [response] => {"status":"success","data":{"pathao":{"name":"Pathao","logo":"https:\/\/api.bdcourier.com\/c-logo\/pathao-logo.png","total_parcel":7,"success_parcel":7,"cancelled_parcel":0,"success_ratio":100},"steadfast":{"name":"SteadFast","logo":"https:\/\/api.bdcourier.com\/c-logo\/steadfast-logo.png","total_parcel":3,"success_parcel":"3","cancelled_parcel":"0","success_ratio":100},"parceldex":{"name":"ParcelDex","logo":"https:\/\/api.bdcourier.com\/c-logo\/parceldex-logo.png","total_parcel":0,"success_parcel":0,"cancelled_parcel":0,"success_ratio":0},"redx":{"name":"Redx","logo":"https:\/\/api.bdcourier.com\/c-logo\/redx-logo.png","total_parcel":8,"success_parcel":7,"cancelled_parcel":1,"success_ratio":87.5},"paperfly":{"name":"PaperFly","logo":"https:\/\/api.bdcourier.com\/c-logo\/paperfly-logo.png","total_parcel":0,"success_parcel":0,"cancelled_parcel":0,"success_ratio":0},"carrybee":{"name":"CarryBee","logo":"https:\/\/api.bdcourier.com\/c-logo\/carrybee-logo.webp","total_parcel":0,"success_parcel":0,"cancelled_parcel":0,"success_ratio":0},"summary":{"total_parcel":18,"success_parcel":17,"cancelled_parcel":1,"success_ratio":94.43999999999999772626324556767940521240234375}},"reports":[]}
+    [status] => 200
+)
+
+2026-01-07 12:45:04 Array
+(
+    [incoming] => Array
+        (
+            [phone] => 01681149497
+        )
+
+)
+
+2026-01-07 12:45:05 Array
+(
+    [incoming] => Array
+        (
+            [phone] => 01681149497
+        )
+
+)
+
+2026-01-07 12:45:05 Array
+(
+    [incoming] => Array
+        (
+            [phone] => 01681149497
+        )
+
+)
+
+2026-01-07 12:45:07 Array
+(
+    [response] => {"status":"success","data":{"pathao":{"name":"Pathao","logo":"https:\/\/api.bdcourier.com\/c-logo\/pathao-logo.png","total_parcel":7,"success_parcel":7,"cancelled_parcel":0,"success_ratio":100},"steadfast":{"name":"SteadFast","logo":"https:\/\/api.bdcourier.com\/c-logo\/steadfast-logo.png","total_parcel":3,"success_parcel":"3","cancelled_parcel":"0","success_ratio":100},"parceldex":{"name":"ParcelDex","logo":"https:\/\/api.bdcourier.com\/c-logo\/parceldex-logo.png","total_parcel":0,"success_parcel":0,"cancelled_parcel":0,"success_ratio":0},"redx":{"name":"Redx","logo":"https:\/\/api.bdcourier.com\/c-logo\/redx-logo.png","total_parcel":8,"success_parcel":7,"cancelled_parcel":1,"success_ratio":87.5},"paperfly":{"name":"PaperFly","logo":"https:\/\/api.bdcourier.com\/c-logo\/paperfly-logo.png","total_parcel":0,"success_parcel":0,"cancelled_parcel":0,"success_ratio":0},"carrybee":{"name":"CarryBee","logo":"https:\/\/api.bdcourier.com\/c-logo\/carrybee-logo.webp","total_parcel":0,"success_parcel":0,"cancelled_parcel":0,"success_ratio":0},"summary":{"total_parcel":18,"success_parcel":17,"cancelled_parcel":1,"success_ratio":94.43999999999999772626324556767940521240234375}},"reports":[]}
+    [status] => 200
+)
+
+2026-01-07 12:45:08 Array
+(
+    [response] => {"status":"success","data":{"pathao":{"name":"Pathao","logo":"https:\/\/api.bdcourier.com\/c-logo\/pathao-logo.png","total_parcel":7,"success_parcel":7,"cancelled_parcel":0,"success_ratio":100},"steadfast":{"name":"SteadFast","logo":"https:\/\/api.bdcourier.com\/c-logo\/steadfast-logo.png","total_parcel":3,"success_parcel":"3","cancelled_parcel":"0","success_ratio":100},"parceldex":{"name":"ParcelDex","logo":"https:\/\/api.bdcourier.com\/c-logo\/parceldex-logo.png","total_parcel":0,"success_parcel":0,"cancelled_parcel":0,"success_ratio":0},"redx":{"name":"Redx","logo":"https:\/\/api.bdcourier.com\/c-logo\/redx-logo.png","total_parcel":8,"success_parcel":7,"cancelled_parcel":1,"success_ratio":87.5},"paperfly":{"name":"PaperFly","logo":"https:\/\/api.bdcourier.com\/c-logo\/paperfly-logo.png","total_parcel":0,"success_parcel":0,"cancelled_parcel":0,"success_ratio":0},"carrybee":{"name":"CarryBee","logo":"https:\/\/api.bdcourier.com\/c-logo\/carrybee-logo.webp","total_parcel":0,"success_parcel":0,"cancelled_parcel":0,"success_ratio":0},"summary":{"total_parcel":18,"success_parcel":17,"cancelled_parcel":1,"success_ratio":94.43999999999999772626324556767940521240234375}},"reports":[]}
+    [status] => 200
+)
+
+2026-01-07 12:45:08 Array
+(
+    [response] => {"status":"success","data":{"pathao":{"name":"Pathao","logo":"https:\/\/api.bdcourier.com\/c-logo\/pathao-logo.png","total_parcel":7,"success_parcel":7,"cancelled_parcel":0,"success_ratio":100},"steadfast":{"name":"SteadFast","logo":"https:\/\/api.bdcourier.com\/c-logo\/steadfast-logo.png","total_parcel":3,"success_parcel":"3","cancelled_parcel":"0","success_ratio":100},"parceldex":{"name":"ParcelDex","logo":"https:\/\/api.bdcourier.com\/c-logo\/parceldex-logo.png","total_parcel":0,"success_parcel":0,"cancelled_parcel":0,"success_ratio":0},"redx":{"name":"Redx","logo":"https:\/\/api.bdcourier.com\/c-logo\/redx-logo.png","total_parcel":8,"success_parcel":7,"cancelled_parcel":1,"success_ratio":87.5},"paperfly":{"name":"PaperFly","logo":"https:\/\/api.bdcourier.com\/c-logo\/paperfly-logo.png","total_parcel":0,"success_parcel":0,"cancelled_parcel":0,"success_ratio":0},"carrybee":{"name":"CarryBee","logo":"https:\/\/api.bdcourier.com\/c-logo\/carrybee-logo.webp","total_parcel":0,"success_parcel":0,"cancelled_parcel":0,"success_ratio":0},"summary":{"total_parcel":18,"success_parcel":17,"cancelled_parcel":1,"success_ratio":94.43999999999999772626324556767940521240234375}},"reports":[]}
+    [status] => 200
+)
+
+2026-01-08 06:16:49 Array
+(
+    [incoming] => 
+)
+
+2026-01-08 06:16:49 Array
+(
+    [error] => phone is required
+)
+
+2026-01-08 06:17:06 Array
+(
+    [incoming] => 
+)
+
+2026-01-08 06:17:06 Array
+(
+    [error] => phone is required
+)
+
+2026-01-08 06:17:12 Array
+(
+    [incoming] => 
+)
+
+2026-01-08 06:17:12 Array
+(
+    [error] => phone is required
+)
+
+2026-01-08 06:17:28 Array
+(
+    [incoming] => 
+)
+
+2026-01-08 06:17:28 Array
+(
+    [error] => phone is required
+)
+

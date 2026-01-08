@@ -1,0 +1,10 @@
+-- MariaDB/MySQL schema for Upohar Luxe
+CREATE DATABASE IF NOT EXISTS upohar_luxe CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE upohar_luxe;
+
+CREATE TABLE IF NOT EXISTS app_state (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  data LONGTEXT NOT NULL,
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+

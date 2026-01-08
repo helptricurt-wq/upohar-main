@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <form id="courierForm">
+    <input type="text" name="phone" placeholder="Enter phone number" value="01681149497" />
+    <button type="submit">Check Courier</button>
+  </form>
+  <pre id="result"></pre>
+  <script>
+    document.getElementById('courierForm').onsubmit = async function(e) {
+      e.preventDefault();
+      const phone = e.target.phone.value;
+      const res = await fetch('/testt/courier-proxy.php', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ phone })
+      });
+      let text = await res.text();
+      let output = '';
+      try {
+        const data = JSON.parse(text);
+        if (data.status === 'success' && data.data) {
+          output += 'Summary:\n';
+          if (data.data.summary) {
+            output += `Total Parcel: ${data.data.summary.total_parcel}\n`;
+            output += `Success Parcel: ${data.data.summary.success_parcel}\n`;
+            output += `Cancelled Parcel: ${data.data.summary.cancelled_parcel}\n`;
+            output += `Success Ratio: ${data.data.summary.success_ratio}%\n\n`;
+          }
+          output += 'Couriers:\n';
+          for (const key in data.data) {
+            if (key === 'summary') continue;
+            const c = data.data[key];
+            output += `- ${c.name}: Total ${c.total_parcel}, Success ${c.success_parcel}, Cancelled ${c.cancelled_parcel}, Success Ratio ${c.success_ratio}%\n`;
+          }
+        } else {
+          output = JSON.stringify(data, null, 2);
+        }
+      } catch (e) {
+        output = text;
+      }
+      document.getElementById('result').textContent = output;
+    };
+  </script>
+</body>
+</html>
